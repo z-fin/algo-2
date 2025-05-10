@@ -56,7 +56,7 @@ Dado el invariante $I$, el teorema del invariante dice que el programa es parcia
 
 es $parcialmente correcto$ porque todavia no sabemos si termina o no.
 
-**eorema de terminación**
+**teorema de terminación**
 Nos ayuda a determinar si un programa finaliza su ejecucion o no utilizando una funcion variante $f_V$. Es como un indicador de cuanto falta para que el programa termine su ejecución. Formalmente, lo definimos como:
 Sea V el producto cartesiano de los dominios de las variables del programa, llamamos función variable o $f_V $, a la funcion $f_V : V \rightarrow Z$.
 El teorema de terminación dice que, si existe una función $f_V$ , un invariante $I$ y $v_0$ un valor de $f_V$ , tales
