@@ -6,7 +6,7 @@ La **especificación** es el proceso mediante el cual se define formalmente:
 - Los requisitos  
 - Los parámetros  
 
-*Importante*: **No** define la implementación.
+*Importante*: **No** define la implementación, es el "que" y no el "como .
 
 ## Estructura Básica
 
