@@ -115,7 +115,7 @@ Ahora el arbol esta balanceado.
 
 Cómo haciamos para determinar la cota inferior para todos los algoritmo de ordenamiento que no tenga ninguna hipotesis extra sobre el arreglo de entrada?
 
-Usamos un arbol binario de decision para representar todas las comparaciones entre dos elementos. O sea, un grafo donde los vertices son comparaciones "es a_i < a_j?", y las aristas representan si ese predicado es verdadero o falso. Luego, las hojas del grafo son los posibles ordenes del arreglo y un camino desde la raiz a la hoja representa una posible permutacion del arreglo (que puede o no estar ordenada). Hay n! permutaciones (ordenes) posibles. Como el arbol es binario la altura es $log_2(n!)$. Esto quiere decir que en el peor caso, independientemente de que algoritmo usemos, siempre vamos a hacer un maximo de $log_2(n!)$ comparaciones. Por ultimo, usamos la aproximacion de Sterling y tenemos que  $log_2(n!) = \Omega(n \ log \ n)$.
+Usamos un arbol binario de decision para representar todas las comparaciones entre dos elementos. O sea, un grafo donde los vertices son comparaciones "es a_i < a_j?", y las aristas representan si ese predicado es verdadero o falso. Luego, las hojas del grafo son los posibles ordenes del arreglo y un camino desde la raiz a la hoja representa una posible permutacion del arreglo (que puede o no estar ordenada). Hay n! permutaciones (ordenes) posibles. Como el arbol es binario la altura es $log_2(n!)$. Esto quiere decir que en el peor caso, independientemente de que algoritmo usemos, siempre vamos a hacer un minimo de $log_2(n!)$ comparaciones. Por ultimo, usamos la aproximacion de Sterling y tenemos que  $log_2(n!) = \Omega(n \ log \ n)$.
 
 ----
 
