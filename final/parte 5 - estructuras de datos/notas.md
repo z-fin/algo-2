@@ -130,8 +130,8 @@ Resolucion de colisiones:
 
 Como recorremos la tabla en direccionamiento abierto:
 - Hashing doble: Técnica de direccionamiento abierto que usa una segunda función de hash para calcular el paso de sondeo, reduciendo aglomeración.
--  Barrido lineal: sufre de aglomeracion primaria
-- Barrido cuadratico:  sufre de aglomeracion secundaria 
+-  Barrido lineal: sufre de aglomeracion primaria - Primary clustering is the tendency for a collision resolution scheme such as linear probing to create long runs of filled slots near the hash position of keys
+- Barrido cuadratico:  sufre de aglomeracion secundaria - Secondary clustering is the tendency for a collision resolution scheme such as quadratic probing to create long runs of filled slots away from the hash position of keys.
 
 | Operación       | Complejidad (Promedio) | Complejidad (Peor Caso) | Condiciones                                                              |
 | --------------- | ---------------------- | ----------------------- | ------------------------------------------------------------------------ |
